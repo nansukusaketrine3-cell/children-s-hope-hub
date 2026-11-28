@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover books and free educational learning resources through Children's Hope Hub.">
+  <meta name="author" content="Nansukusa Ketrine">
+  <title>Learning Resources | Children's Hope Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/main.js" defer></script>
+  <script src="js/books.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="top-bar">
+      <p>Education creates a brighter future.</p>
+      <p>Educate • Empower • Transform</p>
+    </div>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">
+        <span class="logo-icon" aria-hidden="true">📖</span>
+        <span>Children's <strong>Hope Hub</strong></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="resources.html">Learning Resources</a></li>
+        <li><a href="scholarships.html">Scholarships</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="resources-hero">
+      <div>
+        <p class="eyebrow">LEARN • DISCOVER • GROW</p>
+        <h1>Explore Learning Resources</h1>
+        <p>
+          Discover books and educational materials to support your
+          learning journey. Knowledge opens doors to opportunity.
+        </p>
+      </div>
+    </section>
+
+    <section class="resource-intro section-padding">
+      <div class="section-heading">
+        <p class="eyebrow">KNOWLEDGE FOR EVERYONE</p>
+        <h2>Find a Book to Inspire You</h2>
+        <p>
+          Search the Open Library catalogue to discover books
+          across different subjects and areas of learning.
+        </p>
+      </div>
+
+      <form id="book-search-form" class="book-search-form">
+        <label for="book-search">Search for a book or subject</label>
+        <div class="search-controls">
+          <input
+            type="search"
+            id="book-search"
+            name="search"
+            placeholder="Try science, mathematics, stories..."
+            required>
+          <button type="submit" id="search-button">Search Books</button>
+        </div>
+      </form>
+
+      <p id="search-status" class="search-status" role="status" aria-live="polite">
+        Search for a subject to discover books.
+      </p>
+
+      <div id="book-results" class="book-grid"></div>
+    </section>
+
+    <section class="resource-note section-padding">
+      <div>
+        <p class="eyebrow">KEEP LEARNING</p>
+        <h2>Every Book Is an Opportunity</h2>
+        <p>
+          Reading helps children develop knowledge, imagination,
+          confidence and problem-solving skills. Explore books,
+          learn something new and keep growing.
+        </p>
+      </div>
+      <div class="resource-note-icon" aria-hidden="true">📖</div>
+    </section>
+
+    <section class="call-to-action">
+      <p class="eyebrow">CHILDREN'S HOPE HUB</p>
+      <h2>Education Can Change a Future</h2>
+      <p>Keep exploring and make learning part of every day.</p>
+      <a href="about.html" class="btn btn-gold">Learn About Our Mission</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div>
+        <h2>Children's Hope Hub</h2>
+        <p>Educate • Empower • Transform</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="resources.html">Learning Resources</a>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h3>Our Vision</h3>
+        <p>Creating opportunities for children to access education and build brighter futures.</p>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>&copy; <span id="current-year">2026</span> Children's Hope Hub. All rights reserved.</p>
+      <p>Book catalogue powered by Open Library.</p>
+    </div>
+  </footer>
+</body>
+</html>

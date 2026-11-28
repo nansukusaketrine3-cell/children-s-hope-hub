@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Children's Hope Hub for questions and information about educational support.">
+  <meta name="author" content="Children's Hope Hub">
+  <title>Contact Us | Children's Hope Hub</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <p>Creating educational opportunities for every child</p>
+    </div>
+
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">📖</span>
+        <span>Children's Hope Hub</span>
+      </a>
+
+      <button id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="scholarships.html">Scholarships</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-hero">
+      <p class="section-label">WE WOULD LOVE TO HEAR FROM YOU</p>
+      <h1>Get in Touch With Us</h1>
+      <p>
+        Have a question, suggestion or idea? Contact Children's Hope Hub.
+        Together, we can help create better educational opportunities.
+      </p>
+    </section>
+
+    <section class="contact-section">
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p>
+          Reach out to us with questions about learning resources,
+          educational support or our mission.
+        </p>
+
+        <div class="contact-info-item">
+          <span>📍</span>
+          <div>
+            <h3>Our Focus</h3>
+            <p>Supporting educational opportunities across Africa.</p>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <span>📚</span>
+          <div>
+            <h3>Learning Support</h3>
+            <p>Questions about educational resources and guidance.</p>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <span>🤝</span>
+          <div>
+            <h3>Partnerships</h3>
+            <p>Ideas for working together to support children's education.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-container">
+        <h2>Send Us a Message</h2>
+
+        <form id="contact-form">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+            minlength="2"
+          >
+
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+          >
+
+          <label for="subject">Subject</label>
+          <input
+            type="text"
+            id="subject"
+            name="subject"
+            placeholder="Enter message subject"
+            required
+            minlength="3"
+          >
+
+          <label for="message">Your Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Write your message here..."
+            required
+            minlength="10"
+          ></textarea>
+
+          <button type="submit" class="btn">Send Message</button>
+
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="current-year"></span> Children's Hope Hub. All rights reserved.</p>
+    <p>Connecting children with opportunities to learn and grow.</p>
+  </footer>
+</body>
+</html>

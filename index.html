@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Children's Hope Hub connects children across Africa with educational support, scholarships, and free learning resources.">
+  <meta name="author" content="Nansukusa Ketrine">
+  <title>Children's Hope Hub | Education for Every Child</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/africa.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="top-bar">
+      <p>Education creates a brighter future.</p>
+      <p>Educate • Empower • Transform</p>
+    </div>
+
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html">
+        <span class="logo-icon" aria-hidden="true">📖</span>
+        <span>Children's <strong>Hope Hub</strong></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="scholarships.html">Scholarships</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="welcome">WELCOME TO CHILDREN'S HOPE HUB</p>
+        <h1>Every Child Deserves a Chance to Learn</h1>
+        <p class="hero-description">
+          We connect children across Africa with educational support,
+          scholarships, and free learning resources to help build a brighter future.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="resources.html" class="btn btn-gold">Explore Resources</a>
+          <a href="about.html" class="btn btn-outline">Learn About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section-padding">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT WE OFFER</p>
+        <h2>Opening Doors to Education</h2>
+        <p>Discover opportunities that support children's learning and development.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">📚</span>
+          <h3>Free Learning Resources</h3>
+          <p>Discover books and educational materials that support learning.</p>
+          <a href="resources.html">Explore resources →</a>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🎓</span>
+          <h3>Scholarship Opportunities</h3>
+          <p>Find information about scholarships and educational support.</p>
+          <a href="scholarships.html">Explore scholarships →</a>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">🌍</span>
+          <h3>Explore African Countries</h3>
+          <p>Learn about African countries and their educational communities.</p>
+          <a href="#discover-africa">Explore Africa →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="mission section-padding">
+      <div class="mission-content">
+        <p class="eyebrow">OUR PURPOSE</p>
+        <h2>Education Is a Right, Not a Privilege</h2>
+        <p>
+          Many children have dreams and ambitions but face challenges
+          accessing quality education. Children's Hope Hub was created
+          to help connect them with learning opportunities and educational support.
+        </p>
+        <p>
+          We believe that every child deserves the opportunity to learn,
+          grow, and build a better future regardless of their background.
+        </p>
+        <a href="about.html" class="btn btn-teal">Read Our Story</a>
+      </div>
+
+      <div class="mission-image">
+        <img
+          src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85"
+          alt="Students learning together in a classroom"
+          loading="lazy">
+      </div>
+    </section>
+
+    <section class="call-to-action">
+      <p class="eyebrow">BE PART OF THE CHANGE</p>
+      <h2>Help Us Bring Hope Through Education</h2>
+      <p>Every opportunity to learn can make a difference in a child's life.</p>
+      <a href="contact.html" class="btn btn-gold">Get Involved</a>
+    </section>
+
+
+    <section class="africa-section" id="discover-africa"></section>
+    <div class="section-heading">
+        <p class="section-label">EXPLORE OUR CONTINENT</p>
+        <h2>Discover Africa</h2>
+        <p>
+        Learn about African countries, their capitals and populations.
+        Knowledge helps us appreciate the communities we serve.
+        </p>
+    </div>
+
+    <div id="africa-status" role="status" aria-live="polite">
+        Loading African countries...
+    </div>
+
+    <div id="africa-results" class="africa-grid"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div>
+        <h2>Children's Hope Hub</h2>
+        <p>Educate • Empower • Transform</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="about.html">About Us</a>
+        <a href="resources.html">Learning Resources</a>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div>
+        <h3>Our Vision</h3>
+        <p>Creating opportunities for children to access education and build brighter futures.</p>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>&copy; <span id="current-year">2026</span> Children's Hope Hub. All rights reserved.</p>
+      <p>Created as a WDD330 individual web application project.</p>
+    </div>
+  </footer>
+</body>
+</html>
